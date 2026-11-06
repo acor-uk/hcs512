@@ -49,12 +49,16 @@ if rules_request.status_code == 200:
         name = rule.get('name')
         type = rule.get('type')
         description = rule.get('htmlDesc')
-        clean_desc = bs(description, "html.parser").get_text(" ", strip=True)
+        tags = rule.get('tags')
+        tags_string =", " .join(tags)
+        # Testing without stripping html tags
+        # clean_desc = bs(description, "html.parser").get_text(" ", strip=True)
         rules_list.append({
             'key': key,
             'name': name,
             'type': type,
-            'description': clean_desc
+            'description': description,
+            'tags':tags_string
         })
         print(f'Key: {key}, Name: {name}, Type: {type}')
     try:
