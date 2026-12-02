@@ -54,8 +54,9 @@ if rules_request.status_code == 200:
         tags = rule.get('sysTags')
         tags_str =", " .join(tags)
         cc_attribute = rule.get('cleanCodeAttribute')
+        cc_category = rule.get('cleanCodeAttributeCategory')
         # Testing without strip tags
-        # clean_desc = bs(description, "html.parser").get_text(" ", strip=True)
+        clean_desc = bs(description, "html.parser").get_text(separator="\n", strip=True)
         rules_list.append({
             'key': key,
             'id':id,
@@ -63,9 +64,10 @@ if rules_request.status_code == 200:
             'type': type,
             'description': description,
             'tags':tags_str,
-            'cleanCodeAttribute':cc_attribute
+            'cleanCodeAttribute':cc_attribute,
+            'cleanCodeCategory':cc_category
         })
-        print(f'Key: {key}, Name: {name}, Type: {type}, Tags: {tags}, Clean Code Attributes: {cc_attribute}')
+        print(f'Key: {key}, Name: {name}, Type: {type},  Clean Code Attributes: {cc_attribute}, Clean Code Category: {cc_category}, Tags: {tags_str}')
     try:
         df = pd.DataFrame(rules_list)
         df.to_csv('comp_rules_list.csv', index=False)

@@ -1,4 +1,5 @@
 import os
+import math
 import requests
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
@@ -59,7 +60,9 @@ project_response = requests.get(
 )
 
 print(project_response.status_code)
-
+paging = project_response.json().get("paging",[])
+pages = math.ceil(paging['total']  / paging['pageSize']) 
+print(f"Pages: {pages}")
 issues = project_response.json().get("issues", [])
 #print(issues)
 
