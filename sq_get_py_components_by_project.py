@@ -84,9 +84,9 @@ for (project_key,) in project_keys:
         time.sleep(1)
 
     components_dataframe["sq_project_key"] = project_key
-    target_output_filename = f"data/{project_key}_components_pyonly.csv"
+    target_output_filename = f"data/components/{project_key}_components_pyonly.csv"
     file_exists = os.path.isfile(target_output_filename)
-    components_dataframe.to_csv(target_output_filename, mode='a', index=False)
+    components_dataframe.to_csv(target_output_filename, mode='w', index=False, header=True)
     component_dataframe_sql = "COPY projects_components (sq_project_key, component_key, component_name, component_path) FROM STDIN WITH (FORMAT CSV, HEADER)" #using standard input like this is a new one for me
     
     with pg.connect(f"dbname={DB} user={PG_USER} password={PG_PASS}") as conn:
