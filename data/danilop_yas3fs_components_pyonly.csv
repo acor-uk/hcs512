@@ -1,0 +1,8 @@
+sq_project_key,component_key,component_name,component_path
+danilop_yas3fs,danilop_yas3fs:yas3fs/__init__.py,__init__.py,yas3fs/__init__.py
+danilop_yas3fs,danilop_yas3fs:yas3fs/_version.py,_version.py,yas3fs/_version.py
+danilop_yas3fs,danilop_yas3fs:contrib/fstab-decode.py,fstab-decode.py,contrib/fstab-decode.py
+danilop_yas3fs,danilop_yas3fs:yas3fs/fuse.py,fuse.py,yas3fs/fuse.py
+danilop_yas3fs,danilop_yas3fs:yas3fs/RecoverYas3fsPlugin.py,RecoverYas3fsPlugin.py,yas3fs/RecoverYas3fsPlugin.py
+danilop_yas3fs,danilop_yas3fs:setup.py,setup.py,setup.py
+danilop_yas3fs,danilop_yas3fs:yas3fs/YAS3FSPlugin.py,YAS3FSPlugin.py,yas3fs/YAS3FSPlugin.py

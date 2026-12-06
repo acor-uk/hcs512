@@ -1,0 +1,12 @@
+gh_repo_id,name,gh_slug,archived,privacy
+1479825208,datasets,acor-uk/datasets,FALSE,FALSE
+1479825493,sentence-transformers,acor-uk/sentence-transformers,FALSE,FALSE
+1479824981,sqlmap,acor-uk/sqlmap,FALSE,FALSE
+1479825255,ChatterBot,acor-uk/ChatterBot,FALSE,FALSE
+1454073166,Plane_Project,acor-uk/Plane_Project,FALSE,FALSE
+1479825381,dirsearch,acor-uk/dirsearch,FALSE,FALSE
+1479825450,qlib,acor-uk/qlib,FALSE,FALSE
+1479825048,FastChat,acor-uk/FastChat,FALSE,FALSE
+1479825155,TTS,acor-uk/TTS,FALSE,FALSE
+1479825307,yowsup,acor-uk/yowsup,FALSE,FALSE
+1479825103,multi-v2ray,acor-uk/multi-v2ray,FALSE,FALSE

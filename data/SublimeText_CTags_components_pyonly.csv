@@ -1,0 +1,16 @@
+sq_project_key,component_key,component_name,component_path
+SublimeText_CTags,SublimeText_CTags:plugins/__init__.py,__init__.py,plugins/__init__.py
+SublimeText_CTags,SublimeText_CTags:plugins/ranking/__init__.py,__init__.py,plugins/ranking/__init__.py
+SublimeText_CTags,SublimeText_CTags:plugins/tests/__init__.py,__init__.py,plugins/tests/__init__.py
+SublimeText_CTags,SublimeText_CTags:plugins/activity_indicator.py,activity_indicator.py,plugins/activity_indicator.py
+SublimeText_CTags,SublimeText_CTags:plugins/cmds.py,cmds.py,plugins/cmds.py
+SublimeText_CTags,SublimeText_CTags:plugins/ctags.py,ctags.py,plugins/ctags.py
+SublimeText_CTags,SublimeText_CTags:plugins/edit.py,edit.py,plugins/edit.py
+SublimeText_CTags,SublimeText_CTags:plugins/tests/mock_sublime.py,mock_sublime.py,plugins/tests/mock_sublime.py
+SublimeText_CTags,SublimeText_CTags:plugins/tests/mock_sublime_plugin.py,mock_sublime_plugin.py,plugins/tests/mock_sublime_plugin.py
+SublimeText_CTags,SublimeText_CTags:plugins/ranking/parse.py,parse.py,plugins/ranking/parse.py
+SublimeText_CTags,SublimeText_CTags:plugin.py,plugin.py,plugin.py
+SublimeText_CTags,SublimeText_CTags:plugins/ranking/rank.py,rank.py,plugins/ranking/rank.py
+SublimeText_CTags,SublimeText_CTags:plugins/tests/test_ctags.py,test_ctags.py,plugins/tests/test_ctags.py
+SublimeText_CTags,SublimeText_CTags:plugins/tests/test_ctagsplugin.py,test_ctagsplugin.py,plugins/tests/test_ctagsplugin.py
+SublimeText_CTags,SublimeText_CTags:plugins/utils.py,utils.py,plugins/utils.py

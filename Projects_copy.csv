@@ -1,0 +1,109 @@
+sq_project_key,last_commit,commit_hash,default_branch,gh_slug,gh_repo_id,name,created,status,privacy,exclusion_reason,archived,forked
+ansible_ansible2,2026-11-23 14:17:55+00:00,cd313f0a8650ded36707a24e2bad61375f1214ce,devel,ansible/ansible,3638964,ansible,2012-03-06 14:58:02+00:00,scanned,public,,active,
+benoitc_gunicorn,2026-11-12 22:27:56+00:00,5ced50eedef45f46fa77702f6a6c5e3272bb9278,master,benoitc/gunicorn,390510,gunicorn,2009-11-30 18:18:08+00:00,scanned,public,,active,
+psf_requests,2026-10-26 17:14:41+00:00,3c7baaa05ab4aa49cc819ce3a819d260de19c157,main,psf/requests,1362490,requests,2011-02-13 18:38:17+00:00,scanned,public,,active,
+sqlalchemy_sqlalchemy,2026-11-24 14:27:02+00:00,9c88919beb770ff0b14deab7e914ff7aaa5c4bd2,main,sqlalchemy/sqlalchemy,159271175,sqlalchemy,2018-11-27 03:35:03+00:00,scanned,public,,active,
+matplotlib_matplotlib,2026-11-28 17:42:32+00:00,6b0c60d497c5ff5e8a2fe0ee7c480d1bf7ed8362,main,matplotlib/matplotlib,1385122,matplotlib,2011-02-19 03:17:12+00:00,scanned,public,,active,
+pallets_click,2026-11-16 17:03:40+00:00,08b803cf32ceb2ae6a772c62d5da42757a897d44,main,pallets/click,19103692,click,2014-04-24 09:52:19+00:00,scanned,public,,active,
+sympy_sympy,2026-11-29 13:18:05+00:00,f1e93aadeed73e1cbfe34a82687b857707e3f140,master,sympy/sympy,640534,sympy,2010-04-30 20:37:14+00:00,scanned,public,,active,
+fugue_credstash,2021-05-07 17:43:54+00:00,df24f9189e843e0cdc700c015ee4f37fbd35dc40,master,fugue/credstash,34271922,credstash,2015-04-20 16:20:15+00:00,scanned,public,,active,
+flask-restful_flask-restful,2023-05-21 03:47:13+00:00,88cce53a8cd65830bf1815185a42ba24e5db78c6,master,flask-restful/flask-restful,6182775,flask-restful,2012-10-12 00:08:51+00:00,scanned,public,,active,
+mopidy_mopidy2,2026-11-26 23:05:20+00:00,ebb1c78eca78b3c9b2341cd493df5f1e6b01c151,main,mopidy/mopidy,447036,mopidy,2009-12-23 14:25:36+00:00,scanned,public,,active,
+scrapy_scrapy2,2026-11-27 13:44:46+00:00,d2052b866c35f036d00307b80208b47ba1f9aa6f,master,scrapy/scrapy,529502,scrapy,2010-02-22 02:01:14+00:00,scanned,public,,active,
+plotly_plotly.R,2026-07-25 00:32:27+00:00,4ff1c3335b196854eae4658ba5844f2bc64f75a1,master,plotly/plotly.R,14579179,plotly.R,2013-11-21 05:56:51+00:00,scanned,public,,active,
+celery_celery2,2026-11-29 15:44:42+00:00,ce68a202adb14a230298b90e62b9dc2aa48426a4,main,celery/celery,184460,celery,2009-04-24 11:31:24+00:00,scanned,public,,active,
+trakt_Plex-Trakt-Scrobbler,2020-08-31 20:29:06+00:00,aeb0bfbe62fad4b06c164f1b95581da7f35dce0b,master,trakt/Plex-Trakt-Scrobbler,3077018,Plex-Trakt-Scrobbler,2011-12-30 22:22:28+00:00,scanned,public,,active,
+,2023-06-07 13:49:30+00:00,fdd7855249340cdf114447822026ded66f17d6a3,main,viper-framework/viper,14262436,viper,2013-11-09 18:24:38+00:00,excluded,public,Repository archived,archived,
+jfinkels_flask-restless,2020-05-16 01:49:16+00:00,3c8e69bf4e2d34caa1671577e6ccddac2e63e168,master,jfinkels/flask-restless,3579088,flask-restless,2012-02-29 05:59:30+00:00,scanned,public,,active,
+,2021-05-03 04:11:22+00:00,9b64548b16ab5ef16603d9a6c2620a16d0df8d46,master,wakatime/legacy-python-cli,11215061,legacy-python-cli,2013-07-06 07:49:30+00:00,excluded,public,Repository archived,archived,
+SublimeText_CTags,2024-01-18 18:54:58+00:00,45e7b8283b28475cf3f7d668b8bd6f8060813a76,development,SublimeText/CTags,1954275,CTags,2011-06-26 01:12:01+00:00,scanned,public,,active,
+danilop_yas3fs,2026-04-25 15:17:22+00:00,c331a9e2d6905c58191c59bbe9ced609176b081f,master,danilop/yas3fs,6865808,yas3fs,2012-11-26 13:39:50+00:00,scanned,public,,active,
+django-nose_django-nose,2021-10-22 14:38:03+00:00,b90f7c96da10048eb5196612bb5cf88a82dfd4c6,main,django-nose/django-nose,323683,django-nose,2009-10-01 17:53:27+00:00,scanned,public,,active,
+cpbotha_nvpy,2026-08-15 17:02:06+00:00,bb4b66e32777c08986b3f461f47f5228adb3460e,master,cpbotha/nvpy,4387772,nvpy,2012-05-20 21:58:10+00:00,scanned,public,,active,
+huggingface_transformers,2026-11-29 08:25:08+00:00,539b6c4e16c3dc36a4cb26509269a22a96163029,main,huggingface/transformers,155220641,transformers,2018-10-29 13:56:00+00:00,scanned,public,,active,
+keras-team_keras,2026-11-26 05:31:43+00:00,769752132143bc2601207b20941f1ac711bb9357,master,keras-team/keras,33015583,keras,2015-03-28 00:35:42+00:00,scanned,public,,active,
+521xueweihan_HelloGitHub,2026-11-27 00:14:31+00:00,10518f58df8ff9af85faab422975f7e124e310d9,master,521xueweihan/HelloGitHub,58028038,HelloGitHub,2016-05-04 06:24:11+00:00,scanned,public,,active,
+open-mmlab_mmdetection,2024-02-05 13:23:18+00:00,cfd5d3a985b0249de009b67d04f37263e11cdf3d,main,open-mmlab/mmdetection,145670234,mmdetection,2018-08-22 07:06:06+00:00,scanned,public,,active,
+commaai_openpilot,2026-11-29 13:39:11+00:00,d95aef46aaaec92b32c0b319b4e39e9fa5bfed4e,master,commaai/openpilot,74627617,openpilot,2016-11-24 01:33:30+00:00,scanned,public,,active,
+zulip_zulip,2026-11-29 15:41:16+00:00,5def7b482e7006ebce36b29e9931a39e8f24ae7e,main,zulip/zulip,43160685,zulip,2015-09-25 16:37:25+00:00,scanned,public,,active,
+,2025-09-30 11:16:06+00:00,3d262bb25690e4eb2e7d3c1309b1e9c406ca4b99,main,facebookresearch/fairseq,101782647,fairseq,2017-08-29 16:26:12+00:00,excluded,public,Repository archived,archived,
+sqlmapproject_sqlmap,2026-11-24 19:02:18+00:00,c9fbd7a34c5df37fcf10f153fd8eb9d04d35b7f1,master,sqlmapproject/sqlmap,4793392,sqlmap,2012-06-26 09:52:15+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+frappe_erpnext,2026-11-29 16:56:45+00:00,a75b5770a0d68cbe1764f50e5ede192ae956aaa1,develop,frappe/erpnext,1864233,erpnext,2011-06-08 08:20:56+00:00,scanned,public,,active,
+TencentARC_GFPGAN,2024-04-02 16:39:30+00:00,7552a7791caad982045a7bbe5634bbf1cd5c8679,master,TencentARC/GFPGAN,349321229,GFPGAN,2021-03-19 06:18:20+00:00,scanned,public,,active,
+zylon-ai_private-gpt,2026-11-26 09:18:14+00:00,16d907133081fb23f377c52b91a87862806d16ce,main,zylon-ai/private-gpt,635240594,private-gpt,2023-05-02 09:15:31+00:00,scanned,public,,active,
+saleor_saleor,2026-11-20 12:18:25+00:00,e1ccf4d580025b06c2ff01441a1e798dc4635f24,main,saleor/saleor,8162715,saleor,2013-02-12 16:46:39+00:00,scanned,public,,active,
+jumpserver_jumpserver2,2026-11-27 10:49:13+00:00,50e3d7695459757b3d7d29938f9c974f14000657,dev,jumpserver/jumpserver,21484781,jumpserver,2014-07-04 03:54:59+00:00,scanned,public,,active,
+meta_prophet,2026-11-24 16:21:08+00:00,573a00da313d2e73c15ffe0cb4e04ec5f35b4b91,main,meta/prophet,73872834,prophet,2016-11-16 01:50:08+00:00,scanned,public,,active,
+,2020-08-02 17:34:20+00:00,897891cafb21ea5b4ac08e728ad2ea212879f7fa,master,binux/pyspider,17066884,pyspider,2014-02-21 19:18:47+00:00,excluded,public,Repository archived,archived,
+lm-sys_FastChat,2025-06-02 15:22:03+00:00,587d5cfa1609a43d192cedb8441cac3c17db105d,main,lm-sys/FastChat,615882673,FastChat,2023-03-19 00:18:02+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+Jrohy_multi-v2ray,2023-07-14 08:25:59+00:00,51138b349a3245636a4cdf67685e97e4dcd89b66,master,Jrohy/multi-v2ray,132300505,multi-v2ray,2018-05-06 02:34:48+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+coqui-ai_TTS,2024-02-10 14:20:58+00:00,dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e,dev,coqui-ai/TTS,265612440,TTS,2020-05-20 15:45:28+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+huggingface_datasets,2026-11-27 14:34:17+00:00,d1ea3d95f10d21c4b4969199baec59bc473114d9,main,huggingface/datasets,250213286,datasets,2020-03-26 09:23:22+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+gunthercox_ChatterBot,2026-11-27 19:02:38+00:00,a7d8ec9d54496b5a8723f5f3b1a61172b488eec4,master,gunthercox/ChatterBot,24561828,ChatterBot,2014-09-28 14:49:00+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+tgalal_yowsup,2021-12-14 08:20:38+00:00,dd47d57a950964bab0c4715e9d56fd8450bc94e2,master,tgalal/yowsup,6523023,yowsup,2012-11-03 19:00:14+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+maurosoria_dirsearch,2026-11-03 20:56:47+00:00,461705af2688ab6644b1f2bf738c46c55ee4d3da,master,maurosoria/dirsearch,9774482,dirsearch,2013-04-30 15:57:40+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+,2026-09-17 09:14:58+00:00,369fe98d228e40c374e21a65fb2028e2a78bd0dc,master,horovod/horovod,99846383,horovod,2017-08-09 19:39:59+00:00,excluded,public,Repository archived,archived,
+microsoft_qlib,2026-10-08 10:15:27+00:00,54355232463878d2eebb91fe0ee5fa7fa1f5976c,main,microsoft/qlib,287463830,qlib,2020-08-14 06:46:00+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+huggingface_sentence-transformers,2026-11-27 13:57:21+00:00,0ca75d3020649caa9ac4d46490141f2d74a8d33d,main,huggingface/sentence-transformers,198616978,sentence-transformers,2019-07-24 10:53:51+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+django-oscar_django-oscar,2026-10-28 12:52:06+00:00,a5ed3c9c17d4cf6ee18aa9795b493172416ab68b,master,django-oscar/django-oscar,1151051,django-oscar,2010-12-08 21:30:32+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+python-poetry_poetry,2026-11-21 10:01:56+00:00,3cc663a738522c90dc2b50fcadc74e39ada4b73a,main,python-poetry/poetry,123303402,poetry,2018-02-28 15:23:47+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+mingrammer_diagrams,2026-11-02 11:11:19+00:00,5a9e8af2d4e48ae2bbd002a4c0ca714d5b9219e1,master,mingrammer/diagrams,237791077,diagrams,2020-02-02 15:23:24+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+OlafenwaMoses_ImageAI,2024-02-20 22:38:05+00:00,2156d1a39a196c72057771d1d16226388c1d7baf,master,OlafenwaMoses/ImageAI,125932201,ImageAI,2018-03-19 23:12:33+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+Qiskit_qiskit,2026-11-29 10:45:47+00:00,6498056f8e75add46517f305e565c513b3570ebe,main,Qiskit/qiskit,83821669,qiskit,2017-03-03 17:02:42+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+,2026-07-30 21:27:01+00:00,a29567f7ce76992fd1f03c51ba9e3b155a37ea51,main,facebookresearch/ParlAI,89266735,ParlAI,2017-04-24 17:10:44+00:00,excluded,public,Repository archived,archived,
+smicallef_spiderfoot,2023-11-05 18:36:23+00:00,0f815a203afebf05c98b605dba5cf0475a0ee5fd,master,smicallef/spiderfoot,4165675,spiderfoot,2012-04-28 07:10:13+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+s0md3v_XSStrike,2025-04-26 08:47:06+00:00,ab27955d367432f944d8f29897e09c15356e76f7,master,s0md3v/XSStrike,95419982,XSStrike,2017-06-26 07:24:44+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+NVIDIA-NeMo_Speech,2026-11-28 18:03:51+00:00,085f576a789000f2d0e4de5a71677080c46979f4,main,NVIDIA-NeMo/Speech,200722670,Speech,2019-08-05 20:16:42+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+mwaskom_seaborn,2026-10-08 01:29:20+00:00,c1cb287835852406691aed60ea0c62710f2c6b18,master,mwaskom/seaborn,4704710,seaborn,2012-06-18 18:41:19+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+nodejs_node-gyp,2026-11-27 09:18:23+00:00,b70e2ba9de4f3667ea8f060fd6f7d6f8bf76c23f,main,nodejs/node-gyp,3342055,node-gyp,2012-02-03 05:50:50+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+postmanlabs_httpbin,2026-11-16 22:05:16+00:00,2c4572bb82727dca9f9fe56b835d2232bc15d531,master,postmanlabs/httpbin,1778471,httpbin,2011-05-20 21:14:01+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+welliamcao_OpsManage,2024-06-15 03:27:11+00:00,800e45ed18d0da168702b277bb45ac41a7301570,v3,welliamcao/OpsManage,89847724,OpsManage,2017-04-30 11:51:03+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+pallets_jinja,2025-06-14 20:34:58+00:00,5ef70112a1ff19c05324ff889dd30405b1002044,main,pallets/jinja,994551,jinja,2010-10-17 13:41:17+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+numenta_nupic-legacy,2024-12-03 17:50:20+00:00,7281482def2a96fbda663e6c39e8351a1886dec7,master,numenta/nupic-legacy,9252533,nupic-legacy,2013-04-05 23:14:27+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+EpistasisLab_tpot,2025-09-11 21:30:34+00:00,1bca6c6a51a79dc7370fbd2a8864a561fc5d7529,main,EpistasisLab/tpot,45495679,tpot,2015-11-03 21:08:40+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+RocketMap_RocketMap,2018-03-22 10:20:56+00:00,97d63a9985faa487ca08c0d2e9f0e8997592e219,develop,RocketMap/RocketMap,64970925,RocketMap,2016-08-04 22:18:49+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+darknessomi_musicbox,2026-11-02 00:37:09+00:00,6c0debb3b9313e59eacc483fd473456b02535e7d,master,darknessomi/musicbox,22628919,musicbox,2014-08-05 03:28:24+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+aws_serverless-application-model,2026-11-20 23:00:48+00:00,43b9deb727410b788b180a441f8ba6b1a0a47fa5,develop,aws/serverless-application-model,70530854,serverless-application-model,2016-10-10 21:36:18+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+aio-libs_aiohttp,2026-11-29 16:59:29+00:00,f6bd242e7d3cf8ab3097fb5be1c5b44464bb80c3,master,aio-libs/aiohttp,13258039,aiohttp,2013-10-01 23:04:01+00:00,scanned,public,,active,
+cookiecutter_cookiecutter,2026-03-04 08:13:03+00:00,c88fbe921c97c58b65f1883ba90a0ab53cc91b34,main,cookiecutter/cookiecutter,11407242,cookiecutter,2013-07-14 18:31:22+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+,2022-11-24 13:53:34+00:00,2fd64d0af65f14df7aa01da591919460dabac4b3,main,elastic/helm-charts,157246127,helm-charts,2018-11-12 16:52:22+00:00,excluded,public,Repository archived,archived,
+d2l-ai_d2l-zh,2023-08-18 04:59:12+00:00,e6b18ccea71451a55fcd861d7b96fddf2587b09a,master,d2l-ai/d2l-zh,101138315,d2l-zh,2017-08-23 04:40:24+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,forked
+encode_django-rest-framework,2026-11-26 12:58:43+00:00,27f065027364f8ad751af7c67c21aa4686bdc272,main,encode/django-rest-framework,1431547,django-rest-framework,2011-03-02 17:13:56+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,
+huggingface_pytorch-image-models,2026-11-27 04:46:31+00:00,36ca667d8f8bd8bbd28a4e2b0bf33aa88cd1bee0,main,huggingface/pytorch-image-models,168799526,pytorch-image-models,2019-02-02 05:51:12+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,
+AUTOMATIC1111_stable-diffusion-webui,2024-07-27 12:49:39+00:00,82a973c04367123ae98bd9abdf80d9eda9b910e2,master,AUTOMATIC1111/stable-diffusion-webui,527591471,stable-diffusion-webui,2022-08-22 14:05:26+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,
+d2l-ai_d2l-en,2024-03-16 22:46:02+00:00,23d7a5aecceee57d1292c56e90cce307f183bb0a,master,d2l-ai/d2l-en,152166877,d2l-en,2018-10-09 01:04:37+00:00,failure,public,"Scan failure, Fork Repo Attempted",active,
+,2026-10-28 12:52:06+00:00,a5ed3c9c17d4cf6ee18aa9795b493172416ab68b,master,acor-uk/django-oscar,1479866540,django-oscar,2010-12-08 21:30:32+00:00,ingested,public,,active,
+,2026-11-21 10:01:56+00:00,3cc663a738522c90dc2b50fcadc74e39ada4b73a,main,acor-uk/poetry,1479867560,poetry,2018-02-28 15:23:47+00:00,ingested,public,,active,
+,2026-11-02 11:11:19+00:00,5a9e8af2d4e48ae2bbd002a4c0ca714d5b9219e1,master,acor-uk/diagrams,1479868541,diagrams,2020-02-02 15:23:24+00:00,ingested,public,,active,
+,2024-02-20 22:38:05+00:00,2156d1a39a196c72057771d1d16226388c1d7baf,master,acor-uk/ImageAI,1479869667,ImageAI,2018-03-19 23:12:33+00:00,ingested,public,,active,
+,2026-12-01 19:48:24+00:00,a73a881f41e67a3af5596a1079de3c23fa518232,main,acor-uk/qiskit,1479870704,qiskit,2017-03-03 17:02:42+00:00,ingested,public,,active,
+,2023-11-05 18:36:23+00:00,0f815a203afebf05c98b605dba5cf0475a0ee5fd,master,acor-uk/spiderfoot,1479871733,spiderfoot,2012-04-28 07:10:13+00:00,ingested,public,,active,
+,2025-04-26 08:47:06+00:00,ab27955d367432f944d8f29897e09c15356e76f7,master,acor-uk/XSStrike,1479872699,XSStrike,2017-06-26 07:24:44+00:00,ingested,public,,active,
+,2026-12-01 17:09:57+00:00,a8de6a10f8fb32652d91a2e53573d49a94201df8,main,acor-uk/Speech,1479873713,Speech,2019-08-05 20:16:42+00:00,ingested,public,,active,
+,2026-10-08 01:29:20+00:00,c1cb287835852406691aed60ea0c62710f2c6b18,master,acor-uk/seaborn,1479874607,seaborn,2012-06-18 18:41:19+00:00,ingested,public,,active,
+,2026-11-27 09:18:23+00:00,b70e2ba9de4f3667ea8f060fd6f7d6f8bf76c23f,main,acor-uk/node-gyp,1479875605,node-gyp,2012-02-03 05:50:50+00:00,ingested,public,,active,
+,2026-12-01 16:41:11+00:00,2931b330353a58631497ce532792fed0263aff37,main,acor-uk/datasets,1479825208,datasets,2026-12-01 20:07:22+00:00,ingested,public,,active,
+,2026-12-01 14:10:25+00:00,789a373ff4b95e5fe697888a11785c21691c356e,main,acor-uk/sentence-transformers,1479825493,sentence-transformers,2026-12-01 20:07:40+00:00,ingested,public,,active,
+,2026-11-30 12:31:06+00:00,e2efd61a01f0931ec90484e42e2ddb3e88eabaea,master,acor-uk/sqlmap,1479824981,sqlmap,2026-12-01 20:07:07+00:00,ingested,public,,active,
+,2026-11-27 19:02:38+00:00,a7d8ec9d54496b5a8723f5f3b1a61172b488eec4,master,acor-uk/ChatterBot,1479825255,ChatterBot,2026-12-01 20:07:25+00:00,ingested,public,,active,
+,2026-11-11 14:18:10+00:00,2a873f1b9cd29f972df66b7d81e802ca14907b30,main,acor-uk/Plane_Project,1454073166,Plane_Project,2026-11-11 14:18:06+00:00,ingested,public,,active,
+,2026-11-03 20:56:47+00:00,461705af2688ab6644b1f2bf738c46c55ee4d3da,master,acor-uk/dirsearch,1479825381,dirsearch,2026-12-01 20:07:33+00:00,ingested,public,,active,
+,2026-10-08 10:15:27+00:00,54355232463878d2eebb91fe0ee5fa7fa1f5976c,main,acor-uk/qlib,1479825450,qlib,2026-12-01 20:07:36+00:00,ingested,public,,active,
+,2025-06-02 15:22:03+00:00,587d5cfa1609a43d192cedb8441cac3c17db105d,main,acor-uk/FastChat,1479825048,FastChat,2026-12-01 20:07:11+00:00,ingested,public,,active,
+,2024-02-10 14:20:58+00:00,dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e,dev,acor-uk/TTS,1479825155,TTS,2026-12-01 20:07:18+00:00,ingested,public,,active,
+,2021-12-14 08:20:38+00:00,dd47d57a950964bab0c4715e9d56fd8450bc94e2,master,acor-uk/yowsup,1479825307,yowsup,2026-12-01 20:07:29+00:00,ingested,public,,active,
+,2023-07-14 08:25:59+00:00,51138b349a3245636a4cdf67685e97e4dcd89b66,master,acor-uk/multi-v2ray,1479825103,multi-v2ray,2026-12-01 20:07:15+00:00,ingested,public,,active,
+,2026-11-16 22:05:16+00:00,2c4572bb82727dca9f9fe56b835d2232bc15d531,master,acor-uk/httpbin,1479945463,httpbin,2011-05-20 21:14:01+00:00,ingested,public,,active,
+,2024-06-15 03:27:11+00:00,800e45ed18d0da168702b277bb45ac41a7301570,v3,acor-uk/OpsManage,1479945977,OpsManage,2017-04-30 11:51:03+00:00,ingested,public,,active,
+,2025-06-14 20:34:58+00:00,5ef70112a1ff19c05324ff889dd30405b1002044,main,acor-uk/jinja,1479946441,jinja,2010-10-17 13:41:17+00:00,ingested,public,,active,
+,2024-12-03 17:50:20+00:00,7281482def2a96fbda663e6c39e8351a1886dec7,master,acor-uk/nupic-legacy,1479946966,nupic-legacy,2013-04-05 23:14:27+00:00,ingested,public,,active,
+,2025-09-11 21:30:34+00:00,1bca6c6a51a79dc7370fbd2a8864a561fc5d7529,main,acor-uk/tpot,1479947451,tpot,2015-11-03 21:08:40+00:00,ingested,public,,active,
+,2018-03-22 10:20:56+00:00,97d63a9985faa487ca08c0d2e9f0e8997592e219,develop,acor-uk/RocketMap,1479947938,RocketMap,2016-08-04 22:18:49+00:00,ingested,public,,active,
+,2026-11-02 00:37:09+00:00,6c0debb3b9313e59eacc483fd473456b02535e7d,master,acor-uk/musicbox,1479948402,musicbox,2014-08-05 03:28:24+00:00,ingested,public,,active,
+,2026-11-30 21:52:06+00:00,753efb5ff55daf57cd86e19fb2908f02d5270ec7,develop,acor-uk/serverless-application-model,1479948869,serverless-application-model,2016-10-10 21:36:18+00:00,ingested,public,,active,
+,2026-03-04 08:13:03+00:00,c88fbe921c97c58b65f1883ba90a0ab53cc91b34,main,acor-uk/cookiecutter,1479949309,cookiecutter,2013-07-14 18:31:22+00:00,ingested,public,,active,
+,2023-08-18 04:59:12+00:00,e6b18ccea71451a55fcd861d7b96fddf2587b09a,master,acor-uk/d2l-zh,1479949805,d2l-zh,2017-08-23 04:40:24+00:00,ingested,public,,active,
+,2026-11-26 12:58:43+00:00,27f065027364f8ad751af7c67c21aa4686bdc272,main,acor-uk/django-rest-framework,1480026583,django-rest-framework,2011-03-02 17:13:56+00:00,identified,public,,active,
+,2026-12-01 19:12:56+00:00,c7e18ab55bbd58ebf8935a9bb60c40fde005483d,main,acor-uk/pytorch-image-models,1480026936,pytorch-image-models,2019-02-02 05:51:12+00:00,identified,public,,active,
+,2024-07-27 12:49:39+00:00,82a973c04367123ae98bd9abdf80d9eda9b910e2,master,acor-uk/stable-diffusion-webui,1480027327,stable-diffusion-webui,2022-08-22 14:05:26+00:00,identified,public,,active,
+,2024-03-16 22:46:02+00:00,23d7a5aecceee57d1292c56e90cce307f183bb0a,master,acor-uk/d2l-en,1480027713,d2l-en,2018-10-09 01:04:37+00:00,identified,public,,active,

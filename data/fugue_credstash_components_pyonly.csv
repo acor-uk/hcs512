@@ -1,0 +1,11 @@
+sq_project_key,component_key,component_name,component_path
+fugue_credstash,fugue_credstash:credstash-migrate-autoversion.py,credstash-migrate-autoversion.py,credstash-migrate-autoversion.py
+fugue_credstash,fugue_credstash:credstash.py,credstash.py,credstash.py
+fugue_credstash,fugue_credstash:credstash_migrate_digests.py,credstash_migrate_digests.py,credstash_migrate_digests.py
+fugue_credstash,fugue_credstash:tests/expand_wildcard_test.py,expand_wildcard_test.py,tests/expand_wildcard_test.py
+fugue_credstash,fugue_credstash:tests/get_session_test.py,get_session_test.py,tests/get_session_test.py
+fugue_credstash,fugue_credstash:tests/key_pair_test.py,key_pair_test.py,tests/key_pair_test.py
+fugue_credstash,fugue_credstash:tests/key_service_test.py,key_service_test.py,tests/key_service_test.py
+fugue_credstash,fugue_credstash:tests/pad_left_test.py,pad_left_test.py,tests/pad_left_test.py
+fugue_credstash,fugue_credstash:setup.py,setup.py,setup.py
+fugue_credstash,fugue_credstash:integration_tests/test_credstash_lib.py,test_credstash_lib.py,integration_tests/test_credstash_lib.py

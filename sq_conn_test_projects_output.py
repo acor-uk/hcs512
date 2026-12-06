@@ -13,13 +13,17 @@ headers = {
 }
 
 params = {
-    'organizationIds': '616bd196-efc5-4225-ba19-7ca88167e4e0'
+    'organizationIds': '616bd196-efc5-4225-ba19-7ca88167e4e0',
+    'pageSize':100
 }
 
 response = requests.get(url, headers=headers, params=params)
 
-print(response.status_code)
-print(response.json())
+projects = {}
 
 for project in response.json().get('projects', []):
-    print(f"Project Key: {project.get('key')}, Name: {project.get('name')}, Visibility: {project.get('visibility')}")
+    sq_project_key = project.get('key')
+    sq_project_name = project.get('name')
+    sq_project_vis = project.get('visibility')
+    print(f"Project Key: {sq_project_key}, Name: {sq_project_name}, Visibility: {sq_project_vis}")
+    projects[sq_project_name] = sq_project_key

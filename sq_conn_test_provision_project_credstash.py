@@ -1,3 +1,14 @@
+"""
+Corkett, A. 2026
+
+This script is a test file that uses the SonarCloud API to provision a project in SonarCloud from GitHub.
+
+The DOP repository ID and name are used to create the installation key, which is then used in the request to provision the project.
+
+DOP repositories can be retrieved from the SonarCloud API using the dop-translation/dop-repositories endpoint.
+
+Environment vars are loaded from the .env file in the parent directory. The SQ_KEY is used for authentication.
+"""
 import os
 import requests
 from dotenv import load_dotenv

@@ -1,0 +1,10 @@
+sq_project_key,component_key,component_name,component_path
+acor-uk_d2l-en,acor-uk_d2l-en:d2l/__init__.py,__init__.py,d2l/__init__.py
+acor-uk_d2l-en,acor-uk_d2l-en:d2l/jax.py,jax.py,d2l/jax.py
+acor-uk_d2l-en,acor-uk_d2l-en:static/post_latex/main.py,main.py,static/post_latex/main.py
+acor-uk_d2l-en,acor-uk_d2l-en:d2l/mxnet.py,mxnet.py,d2l/mxnet.py
+acor-uk_d2l-en,acor-uk_d2l-en:ci/docker/print_versions.py,print_versions.py,ci/docker/print_versions.py
+acor-uk_d2l-en,acor-uk_d2l-en:setup.py,setup.py,setup.py
+acor-uk_d2l-en,acor-uk_d2l-en:ci/submit-job.py,submit-job.py,ci/submit-job.py
+acor-uk_d2l-en,acor-uk_d2l-en:d2l/tensorflow.py,tensorflow.py,d2l/tensorflow.py
+acor-uk_d2l-en,acor-uk_d2l-en:d2l/torch.py,torch.py,d2l/torch.py

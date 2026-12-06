@@ -1,0 +1,9 @@
+sq_project_key,component_key,component_name,component_path
+acor-uk_httpbin,acor-uk_httpbin:httpbin/__init__.py,__init__.py,httpbin/__init__.py
+acor-uk_httpbin,acor-uk_httpbin:httpbin/core.py,core.py,httpbin/core.py
+acor-uk_httpbin,acor-uk_httpbin:httpbin/filters.py,filters.py,httpbin/filters.py
+acor-uk_httpbin,acor-uk_httpbin:httpbin/helpers.py,helpers.py,httpbin/helpers.py
+acor-uk_httpbin,acor-uk_httpbin:httpbin/redirect_targets.py,redirect_targets.py,httpbin/redirect_targets.py
+acor-uk_httpbin,acor-uk_httpbin:httpbin/structures.py,structures.py,httpbin/structures.py
+acor-uk_httpbin,acor-uk_httpbin:test_httpbin.py,test_httpbin.py,test_httpbin.py
+acor-uk_httpbin,acor-uk_httpbin:httpbin/utils.py,utils.py,httpbin/utils.py

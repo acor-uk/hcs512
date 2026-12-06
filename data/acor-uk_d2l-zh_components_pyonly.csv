@@ -1,0 +1,15 @@
+sq_project_key,component_key,component_name,component_path
+acor-uk_d2l-zh,acor-uk_d2l-zh:contrib/to-rm-mx-contrib-text/d2lzh/__init__.py,__init__.py,contrib/to-rm-mx-contrib-text/d2lzh/__init__.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:contrib/to-rm-mx-contrib-text/d2lzh/text/__init__.py,__init__.py,contrib/to-rm-mx-contrib-text/d2lzh/text/__init__.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:d2l/__init__.py,__init__.py,d2l/__init__.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:contrib/to-rm-mx-contrib-text/d2lzh/text/embedding.py,embedding.py,contrib/to-rm-mx-contrib-text/d2lzh/text/embedding.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:static/post_latex/main.py,main.py,static/post_latex/main.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:d2l/mxnet.py,mxnet.py,d2l/mxnet.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:d2l/paddle.py,paddle.py,d2l/paddle.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:ci/docker/print_versions.py,print_versions.py,ci/docker/print_versions.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:setup.py,setup.py,setup.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:ci/submit-job.py,submit-job.py,ci/submit-job.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:d2l/tensorflow.py,tensorflow.py,d2l/tensorflow.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:d2l/torch.py,torch.py,d2l/torch.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:contrib/to-rm-mx-contrib-text/d2lzh/utils.py,utils.py,contrib/to-rm-mx-contrib-text/d2lzh/utils.py
+acor-uk_d2l-zh,acor-uk_d2l-zh:contrib/to-rm-mx-contrib-text/d2lzh/text/vocab.py,vocab.py,contrib/to-rm-mx-contrib-text/d2lzh/text/vocab.py
