@@ -26,7 +26,9 @@ HEADERS = {
 
 project_params= {
     "organization": "acor-uk",
-    "project": "fugue_credstash"
+    "project": "fugue_credstash",
+    "ps":1,
+    "p":2
 }
 
 
@@ -61,7 +63,7 @@ project_response = requests.get(
 print(project_response.status_code)
 
 issues = project_response.json().get("issues", [])
-#print(issues)
+print(issues)
 
 for issue in issues:
     start_line = issue.get("textRange").get("startLine")

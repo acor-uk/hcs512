@@ -1,0 +1,31 @@
+{
+  "key": "AaJPY8riJnoYVeJxs621",
+  "rule": "python:S3776",
+  "severity": "CRITICAL",
+  "component": "jumpserver_jumpserver2:apps/assets/serializers/platform.py",
+  "project": "jumpserver_jumpserver2",
+  "line": 352,
+  "hash": "62ac57dd32c6302630e54dadf967279e",
+  "textRange": {
+    "startLine": 352,
+    "endLine": 352,
+    "startOffset": 8,
+    "endOffset": 16
+  },
+  "flows": [
+    {
+      "locations": [
+        {
+          "component": "jumpserver_jumpserver2:apps/assets/serializers/platform.py",
+          "textRange": {
+            "startLine": 357,
+            "endLine": 357,
+            "startOffset": 8,
+            "endOffset": 10
+          },
+          "msg": "+1"
+        }
+      ]
+    }
+  ]
+}
